@@ -1,0 +1,132 @@
+{
+ "brunel": {
+  "body": {
+   "gender": 1.0,
+   "age": 0.55,
+   "muscle": 0.5,
+   "weight": 0.52,
+   "height": 0.42,
+   "proportions": 0.6,
+   "race": {
+    "caucasian": 1.0
+   }
+  },
+  "skin": "young_caucasian_male",
+  "eye": "brown",
+  "hair": "short02",
+  "eyebrows": "eyebrow006",
+  "clothes": [
+   "male_elegantsuit01",
+   "shoes01"
+  ]
+ },
+ "lady": {
+  "body": {
+   "gender": 0.0,
+   "age": 0.5,
+   "muscle": 0.45,
+   "weight": 0.48,
+   "height": 0.5,
+   "proportions": 0.75,
+   "race": {
+    "caucasian": 1.0
+   }
+  },
+  "skin": "young_caucasian_female",
+  "eye": "green",
+  "hair": "bob02",
+  "eyebrows": "eyebrow001",
+  "eyelashes": "eyelashes02",
+  "clothes": [
+   "female_elegantsuit01",
+   "shoes02"
+  ]
+ },
+ "worker": {
+  "body": {
+   "gender": 1.0,
+   "age": 0.55,
+   "muscle": 0.7,
+   "weight": 0.6,
+   "height": 0.55,
+   "proportions": 0.6,
+   "race": {
+    "african": 1.0
+   }
+  },
+  "skin": "young_african_male",
+  "eye": "brown",
+  "hair": "short04",
+  "eyebrows": "eyebrow009",
+  "clothes": [
+   "male_worksuit01",
+   "shoes04"
+  ]
+ },
+ "boss": {
+  "body": {
+   "gender": 1.0,
+   "age": 0.8,
+   "muscle": 0.4,
+   "weight": 0.85,
+   "height": 0.45,
+   "proportions": 0.4,
+   "race": {
+    "caucasian": 1.0
+   }
+  },
+  "skin": "old_caucasian_male",
+  "eye": "grey",
+  "hair": "short01",
+  "eyebrows": "eyebrow010",
+  "clothes": [
+   "male_elegantsuit01",
+   "shoes01"
+  ]
+ },
+ "girl": {
+  "body": {
+   "gender": 0.0,
+   "age": 0.42,
+   "muscle": 0.45,
+   "weight": 0.46,
+   "height": 0.45,
+   "proportions": 0.7,
+   "race": {
+    "asian": 1.0
+   }
+  },
+  "skin": "young_asian_female",
+  "eye": "brown",
+  "hair": "ponytail01",
+  "eyebrows": "eyebrow002",
+  "eyelashes": "eyelashes01",
+  "clothes": [
+   "female_casualsuit02",
+   "shoes05"
+  ]
+ },
+ "miss": {
+  "body": {
+   "gender": 0.0,
+   "age": 0.46,
+   "muscle": 0.45,
+   "weight": 0.5,
+   "height": 0.48,
+   "proportions": 0.7,
+   "race": {
+    "african": 0.7,
+    "caucasian": 0.3
+   }
+  },
+  "skin": "young_african_female",
+  "eye": "brownlight",
+  "hair": "braid01",
+  "eyebrows": "eyebrow003",
+  "eyelashes": "eyelashes02",
+  "clothes": [
+   "female_elegantsuit01",
+   "shoes02"
+  ]
+ }
+}
